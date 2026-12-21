@@ -1,4 +1,4 @@
-﻿(() => {
+(() => {
   const dictionary = {
     site_name: { zh: '杨牧', en: 'Mu Yang' },
     tagline: { zh: '我见青山多妩媚', en: 'I find the green mountains enchanting' },
@@ -16,7 +16,7 @@
     search_page_desc: { zh: '输入关键词检索站内页面内容。', en: 'Type keywords to search content across this website.' },
     search_no_result: { zh: '未找到相关结果。', en: 'No matching results.' },
     left_profile_title: { zh: '学者档案', en: 'Scholar Profile' },
-    left_profile_desc: { zh: '计量语言学、数据驱动语言学、依存语法、复杂网络', en: 'Quantitative linguistics, data-driven linguistics, dependency syntax, and complex networks' },
+    left_profile_desc: { zh: '计量语言学、数据驱动语言学、语言复杂网络、计算社会科学、语言演化', en: 'Quantitative linguistics, data-driven linguistics, complex language networks, computational social science, and language evolution' },
     left_contact_title: { zh: '联系方式', en: 'Contacts' },
     label_github: { zh: 'GitHub', en: 'GitHub' },
     label_email: { zh: '邮箱', en: 'Email' },
@@ -44,7 +44,7 @@
     about_role_label: { zh: '职称：', en: 'Position: ' },
     about_role_value: { zh: '浙江大学在读博士', en: 'Doctoral Student, Zhejiang University' },
     about_research_label: { zh: '研究领域：', en: 'Research Areas: ' },
-    about_research_value: { zh: '计量语言学、数据驱动语言学、依存语法、复杂网络', en: 'Quantitative linguistics, data-driven linguistics, dependency syntax, and complex networks' },
+    about_research_value: { zh: '计量语言学、数据驱动语言学、语言复杂网络、计算社会科学、语言演化', en: 'Quantitative linguistics, data-driven linguistics, complex language networks, computational social science, and language evolution' },
     about_mail_label: { zh: '邮箱：', en: 'Email: ' },
     about_edu_title: { zh: '教育与任职', en: 'Education and Appointments' },
     about_edu_1: { zh: '2016-2020：山东大学 翻译学院 文学学士', en: '2016-2020: B.A., School of Translation Studies, Shandong University' },
