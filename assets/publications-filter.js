@@ -13,6 +13,20 @@
   const papers = [
     {
       title: {
+        zh: 'Can higher-order structures in language be recovered from pairwise projections?',
+        en: 'Can higher-order structures in language be recovered from pairwise projections?',
+      },
+      authors: { zh: ['Mu Yang', 'Haitao Liu'], en: ['Mu Yang', 'Haitao Liu'] },
+      venue: { zh: 'Journal of Complex Networks, 14(6), cnag049', en: 'Journal of Complex Networks, 14(6), cnag049' },
+      year: 2026,
+      link: 'https://academic.oup.com/comnet/article-pdf/14/6/cnag049/74982653/cnag049.pdf',
+      type: 'article',
+      domains: ['complex-network'],
+      indices: ['SCIE'],
+      collaborators: { zh: ['Haitao Liu'], en: ['Haitao Liu'] },
+    },
+    {
+      title: {
         zh: 'Social Centrality Differentiation Shapes the Dynamics of Linguistic Diffusion',
         en: 'Social Centrality Differentiation Shapes the Dynamics of Linguistic Diffusion',
       },
