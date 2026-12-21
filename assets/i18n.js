@@ -63,6 +63,8 @@
     about_skills_4: { zh: '学术写作与排版：使用 LaTeX 进行论文排版与投稿材料准备。', en: 'Academic writing and typesetting: using LaTeX for manuscript formatting and submission preparation.' },
     about_skills_5: { zh: 'AI for Linguistics：使用 Codex 等 agent 辅助语言学研究，并结合多种编程语言开发语言学软件。', en: 'AI for Linguistics: using agents such as Codex to support linguistic research and developing linguistic software with multiple programming languages.' },
     about_network_title: { zh: '学术网络', en: 'Academic Network' },
+    about_awards_title: { zh: '获奖', en: 'Awards' },
+    about_awards_1: { zh: '2025年：浙江大学人文社会科学成果奖二等奖', en: '2025: Second Prize, Zhejiang University Humanities and Social Sciences Research Achievement Award' },
     about_network_mentorship_label: { zh: '师承', en: 'Lineage' },
     about_network_lineage_1: { zh: '索绪尔', en: 'Ferdinand de Saussure' },
     about_network_lineage_2: { zh: '梅耶', en: 'Antoine Meillet' },
