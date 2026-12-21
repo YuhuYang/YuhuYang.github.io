@@ -37,6 +37,8 @@
   let dragOffsetX = 0;
   let dragOffsetY = 0;
   let dragMoved = false;
+  let pointerDownX = 0;
+  let pointerDownY = 0;
   let dpr = Math.min(window.devicePixelRatio || 1, 2);
   let width = 0;
   let height = 0;
@@ -148,6 +150,12 @@
         }
       }
 
+      if (a === draggingNode) {
+        a.vx = 0;
+        a.vy = 0;
+        continue;
+      }
+
       a.vx += (centerX - a.x) * 0.0009;
       a.vy += (centerY - a.y) * 0.0009;
 
@@ -243,9 +251,11 @@
     const p = pointerPos(e);
     const nx = p.x - dragOffsetX;
     const ny = p.y - dragOffsetY;
-    if (Math.hypot(nx - draggingNode.x, ny - draggingNode.y) > 1.2) {
+    // Measure actual pointer travel, not the node's animated displacement.
+    if (Math.hypot(p.x - pointerDownX, p.y - pointerDownY) > 6) {
       dragMoved = true;
     }
+    if (!dragMoved) return;
     draggingNode.x = nx;
     draggingNode.y = ny;
     draggingNode.vx = 0;
@@ -253,10 +263,13 @@
   }
 
   canvas.addEventListener('pointerdown', (e) => {
+    if (e.button !== 0 || draggingNode) return;
     const p = pointerPos(e);
     const node = pickNode(p.x, p.y);
     if (!node) return;
     draggingNode = node;
+    pointerDownX = p.x;
+    pointerDownY = p.y;
     dragOffsetX = p.x - node.x;
     dragOffsetY = p.y - node.y;
     dragMoved = false;
@@ -269,12 +282,19 @@
   });
 
   canvas.addEventListener('pointerup', (e) => {
+    const node = draggingNode;
+    const p = pointerPos(e);
+    const isClick = node && !dragMoved
+      && Math.hypot(p.x - pointerDownX, p.y - pointerDownY) <= 6;
     if (draggingNode) {
       draggingNode = null;
       canvas.style.cursor = hoveredNode && hoveredNode.link ? 'pointer' : 'default';
     }
     if (canvas.hasPointerCapture(e.pointerId)) {
       canvas.releasePointerCapture(e.pointerId);
+    }
+    if (isClick && node.link) {
+      window.open(node.link, '_blank', 'noopener,noreferrer');
     }
   });
 
@@ -296,18 +316,6 @@
   canvas.addEventListener('mouseleave', () => {
     hoveredNode = null;
     canvas.style.cursor = 'default';
-  });
-
-  canvas.addEventListener('click', (e) => {
-    if (draggingNode || dragMoved) {
-      dragMoved = false;
-      return;
-    }
-    const p = pointerPos(e);
-    const node = pickNode(p.x, p.y);
-    if (node && node.link) {
-      window.open(node.link, '_blank', 'noopener,noreferrer');
-    }
   });
 
   window.addEventListener('resize', resize);
