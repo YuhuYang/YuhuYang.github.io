@@ -7,6 +7,11 @@
 
   const collaboratorLinks = {
     'Haitao Liu': 'https://faculty.fudan.edu.cn/lht/zh_CN/index.htm',
+    'Lihe Huang': 'https://ageing.tongji.edu.cn/info/1022/4912.htm',
+    'Tsy Yih': 'https://ageing.tongji.edu.cn/info/1022/4921.htm',
+    'Cai Yansheng': 'https://hyxy.nankai.edu.cn/info/1220/2744.htm',
+    'Kexin Yang': 'https://www.researchgate.net/profile/Kexin-Yang-20',
+    'Huibin Zhuang': 'https://faculty.sdu.edu.cn/zhuanghuibin/zh_CN/index.htm',
   };
 
   const publicationAuthors = [
