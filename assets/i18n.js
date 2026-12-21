@@ -64,7 +64,7 @@
     about_skills_5: { zh: 'AI for Linguistics：使用 Codex 等 agent 辅助语言学研究，并结合多种编程语言开发语言学软件。', en: 'AI for Linguistics: using agents such as Codex to support linguistic research and developing linguistic software with multiple programming languages.' },
     about_network_title: { zh: '学术网络', en: 'Academic Network' },
     about_awards_title: { zh: '获奖', en: 'Awards' },
-    about_awards_1: { zh: '2025年：浙江大学人文社会科学成果奖二等奖', en: '2025: Second Prize, Zhejiang University Humanities and Social Sciences Research Achievement Award' },
+    about_awards_1: { zh: '2026年：《数据驱动的汉语动名兼类研究》，获浙江大学第十二届学生人文社科研究优秀成果奖二等奖', en: '2026: A Data-Driven Study of Verbo-Nominal Ambiguity in Chinese, Second Prize at Zhejiang University\'s 12th Student Awards for Outstanding Research Achievements in the Humanities and Social Sciences' },
     about_network_mentorship_label: { zh: '师承', en: 'Lineage' },
     about_network_lineage_1: { zh: '索绪尔', en: 'Ferdinand de Saussure' },
     about_network_lineage_2: { zh: '梅耶', en: 'Antoine Meillet' },
