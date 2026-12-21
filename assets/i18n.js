@@ -157,7 +157,7 @@
     contact_office: { zh: '办公室：浙江大学紫金港校区东5教学楼206', en: 'Office: Room 206, East Building 5, Zijingang Campus, Zhejiang University' },
     contact_hours: { zh: '', en: '' },
     collab_title: { zh: '学术合作', en: 'Research Collaboration' },
-    collab_desc: { zh: '欢迎就以下主题进行合作：句法计量与计算、跨语言比较、语言普遍性与多样性探索、软件开发。', en: 'Open to collaboration on syntactic quantification and computation, cross-linguistic comparison, exploration of linguistic universals and diversity, and software development.' },
+    collab_desc: { zh: '欢迎就以下主题进行合作：句法计量与计算、跨语言比较、语言普遍性与多样性探索、软件开发。', en: 'Open to collaboration on quantitative syntax analysis, cross-linguistic comparison, linguistic universals and diversity, distributional semantics, and software development.' },
 
     guestbook_title: { zh: '留言板', en: 'Guestbook' },
     guestbook_desc: { zh: '可直接通过邮箱发送留言，我会通过邮箱回复。', en: 'Send your message via email directly, and I will reply by email.' },
